@@ -143,7 +143,7 @@ O tutorial pede para escolher **um** dos dois formatos oficiais para o `C_mapa_a
 1. **Formato A — Tabela RACI** (`# | Ator | Categoria | Responsável (R) | Aprovador (A) | Consultado (C) | Informado (I) | Entra na jornada | Sai da jornada`)
 2. **Formato B — Diagrama Mermaid (`flowchart LR`) + tabela de atores** (`Ator | Tipo | Papel`)
 
-Qual formato você decide usar em `C_mapa_atores.md`? *(Obs.: verificado no tutorial que o mínimo é 6 rodadas na tabela/checklist e 8 rodadas no texto da Parte C — não há exigência de 10.)*
+Qual formato você decide usar em `C_mapa_atores.md`?
 
 **Resposta (Usuário):**
 1
